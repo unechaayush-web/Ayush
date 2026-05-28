@@ -28,7 +28,7 @@ Currently, I am building AI-powered biomedical systems focused on:
 
 * Scikit-learn
 * XGBoost
-* PyTorch
+* Tensorflow
 * Model Training & Evaluation
 
 ## Bioinformatics & Cheminformatics
